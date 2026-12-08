@@ -79,6 +79,14 @@ func _on_boost_zone_body_entered(body: Node2D) -> void:
 		$Car.start_boost()
 
 
+# Mancha de aceite (zona de peligro). Su mascara solo tiene la capa 2 "coche",
+# por eso la bola de prueba (capa 3) pasa por encima y no la activa.
+func _on_oil_body_entered(body: Node2D) -> void:
+	print("Mancha de aceite: entra ", body.name)
+	if body == $Car and racing:
+		$Car.speed = $Car.speed * 0.5 # pierde la mitad de la velocidad
+
+
 func _on_finish_body_entered(body: Node2D) -> void:
 	# Al salir también se cruza la meta, por eso hace falta el checkpoint
 	if body == $Car and racing and checkpoint_passed:

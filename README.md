@@ -12,6 +12,13 @@ Juego de carreras contrarreloj en 2D visto desde arriba. El coche avanza solo y 
 
 ## Versiones
 
+### T3.1 · Capas y disparadores
+
+- Nueva mancha de aceite en la recta de la derecha: si el coche pasa por encima pierde la mitad de la velocidad.
+- Las capas de física tienen nombre y todas las zonas detectan solo al coche.
+- Bola azul de prueba (capa "pruebas") para comprobar que las zonas no la detectan.
+- Explicado en `docs/fisicas.md`.
+
 ### v0.2
 
 - Zonas turbo (naranjas) en las dos rectas largas: durante 1 s el coche va 1,5 veces más rápido.
@@ -53,3 +60,5 @@ Juego de carreras contrarreloj en 2D visto desde arriba. El coche avanza solo y 
 - `BoostTimer` (Timer dentro de Car) controla cuánto dura el turbo.
 - `Finish`, `Checkpoint`, `BoostZone1` y `BoostZone2` son Area2D y avisan con `body_entered`.
 - El récord se guarda en `user://best_time.txt`.
+- `OilZone` (Area2D) es la mancha de aceite y avisa a Main con `body_entered`.
+- `TestBody` + `scripts/test_body.gd`: cuerpo de prueba que va de un lado a otro por encima de la mancha.

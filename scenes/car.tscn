@@ -7,6 +7,7 @@
 size = Vector2(44, 22)
 
 [node name="Car" type="CharacterBody2D" unique_id=433827001]
+collision_layer = 2
 motion_mode = 1
 script = ExtResource("1_qt2eu")
 

@@ -61,6 +61,16 @@
 |---|---|---|
 | Windows (escritorio) | Abrir la build fuera del editor y dar una vuelta con turbo |  |
 
+## T3.1 · Capas y disparadores
+
+| Acción | Resultado esperado | Resultado real |
+|---|---|---|
+| Pasar con el coche por la mancha de aceite | Entra `Car` y pierde la mitad de la velocidad | Correcto: en Output sale "Mancha de aceite: entra Car" y la velocidad baja de 400 a 200 |
+| Dejar que la bola de prueba (capa 3) pase por la mancha | No pasa nada | Correcto: la bola pasa por encima muchas veces y en Output no sale nada |
+| Poner también la capa 3 en la máscara de OilZone (prueba) | Ahora sí debería detectar la bola | Sale "entra TestBody" 8 veces en una vuelta. Lo vuelvo a dejar solo con la capa 2 |
+| El coche pasa por encima de la bola | No chocan (la máscara del coche solo tiene muros) | Correcto, choques = 0 |
+| Dar una vuelta entera con las nuevas capas | Turbos, checkpoint y meta siguen funcionando | Correcto: 2 turbos y vuelta completa en unos 7 s |
+
 ## Pendiente
 
 - Medallas según el tiempo.

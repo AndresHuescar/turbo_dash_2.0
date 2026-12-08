@@ -42,6 +42,12 @@ restart={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="muros"
+2d_physics/layer_2="coche"
+2d_physics/layer_3="pruebas"
+
 [rendering]
 
 renderer/rendering_method="gl_compatibility"
